@@ -11,14 +11,16 @@ I ship production systems with live users: a hospital management platform runnin
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-## 🏭 Production systems — WIK Technologies (Lead Engineer)
+## Production systems — WIK Technologies (Lead Engineer)
 
 Enterprise platforms serving live users daily. The code is proprietary, but every product below is live and verifiable today:
 
@@ -29,7 +31,7 @@ Enterprise platforms serving live users daily. The code is proprietary, but ever
 | **WIK-POS Desktop** | Offline-first Electron POS suite with hardware-bound JWT licensing, KRA eTIMS, M-Pesa STK Push — retail, hotel F&B, and pharmacy editions | [wiktechnologies.com/downloads](https://wiktechnologies.com/downloads) |
 | **Hermes Ops** | Self-hosted multi-agent AI operations platform: 9 specialist agent profiles across Telegram/WhatsApp/web, 3 cron pipelines with 1,600+ executions, multi-provider LLM routing | internal |
 
-## 🚀 Live products & open source
+## Live products & open source
 
 | Project | What it is | Links |
 |---|---|---|
@@ -40,14 +42,15 @@ Enterprise platforms serving live users daily. The code is proprietary, but ever
 | **Votewatch** | Election-integrity platform for transparent polling observation — in active development | [Code](https://github.com/Paul-Karonji/Votewatch) |
 | **biashara-hub** | Medusa.js v2 headless commerce with native M-Pesa Daraja STK Push checkout | [Code](https://github.com/Paul-Karonji/biashara-hub) |
 
-## 🧰 Stack
+## Stack
 
-- Languages: TypeScript · JavaScript · Go · PHP · Kotlin · Python · SQL
+- Languages: TypeScript · JavaScript · Go · PHP · Python · Kotlin · Dart · SQL
 - Backend: Node.js · NestJS · Express · Laravel · Socket.IO · Prisma · REST & WebSockets
-- Frontend: React 19 · Next.js · React Native (Expo) · Electron · Tailwind CSS
+- Frontend: React 19 · Next.js · Tailwind CSS
+- Mobile & desktop: Flutter · React Native (Expo) · Kotlin · Electron
 - Payments & Kenya rails: M-Pesa Daraja (STK Push, C2B callbacks) · Paystack · KRA eTIMS (OSCU/VSCU) · Africa's Talking
 - AI & infra: MCP server development · multi-model LLM orchestration (Anthropic/OpenAI/Groq/Mistral) · Docker · GitHub Actions CI/CD · Redis · PostgreSQL/SQLite/TiDB
 
-## 📫 Open to
+## Open to
 
 Senior / Lead remote roles and select client builds. Email karonjipaul.w@gmail.com — I reply fast.
