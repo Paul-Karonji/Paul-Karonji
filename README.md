@@ -2,7 +2,7 @@
 
 **Full-Stack Software Engineer** — Nairobi, Kenya (remote-ready, UTC+3)
 
-I ship production systems with live users: a hospital management platform running in **3 hospitals**, SaaS products processing **real Visa card payments**, and an **offline-first POS suite with KRA eTIMS fiscalization**. Final-year BSc Software Development student (KCA University), working fully remote and async across Kenya's payment rails, offline-first architecture, real-time systems, and AI agent tooling.
+I ship production systems with live users: a hospital management platform running in 3 hospitals, SaaS products processing real Visa card payments, and an offline-first POS suite with KRA eTIMS fiscalization. Final-year BSc Software Development student (KCA University), working fully remote and async across Kenya's payment rails, offline-first architecture, real-time systems, and AI agent tooling.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-paulkaronji.netlify.app-7430F7?style=flat-square)](https://paulkaronji.netlify.app)
 [![Resume](https://img.shields.io/badge/Resume-PDF-111111?style=flat-square)](https://paulkaronji.netlify.app/resume.pdf)
@@ -33,21 +33,21 @@ Enterprise platforms serving live users daily. The code is proprietary, but ever
 
 | Project | What it is | Links |
 |---|---|---|
-| **DueSync** | Task-management PWA shipping a native **13-tool MCP server** so AI agents can create, complete, and auto-schedule deep-work tasks; two-way Google Calendar sync | [Live](https://duesync.vercel.app) · [Code](https://github.com/Paul-Karonji/DueSync) |
-| **K-Track** | Tutor-agency SaaS processing real Visa card payments via Paystack with USD→KES conversion — **94% payment collection rate** | [Live](https://ktrack.vercel.app) |
+| **DueSync** | Task-management PWA shipping a native 13-tool MCP server so AI agents can create, complete, and auto-schedule deep-work tasks; two-way Google Calendar sync | [Live](https://duesync.vercel.app) · [Code](https://github.com/Paul-Karonji/DueSync) |
+| **K-Track** | Tutor-agency SaaS processing real Visa card payments via Paystack with USD→KES conversion — 94% payment collection rate | [Live](https://ktrack.vercel.app) |
 | **MtaaKeys** | Kenyan property marketplace + rental management: 5 roles with RLS, dual Paystack revenue systems, node-cron lifecycle jobs | [Live](https://www.mtaakeys.com/) |
-| **wiktrack** | Android M-Pesa income tracker: custom **Kotlin module** parsing M-Pesa SMS into ledgers, local-first SQLite, Supabase sync | [Live](https://wiktrack.vercel.app) · [Code](https://github.com/Paul-Karonji/wiktrack) |
+| **wiktrack** | Android M-Pesa income tracker: custom Kotlin module parsing M-Pesa SMS into ledgers, local-first SQLite, Supabase sync | [Live](https://wiktrack.vercel.app) · [Code](https://github.com/Paul-Karonji/wiktrack) |
 | **Votewatch** | Election-integrity platform for transparent polling observation — in active development | [Code](https://github.com/Paul-Karonji/Votewatch) |
 | **biashara-hub** | Medusa.js v2 headless commerce with native M-Pesa Daraja STK Push checkout | [Code](https://github.com/Paul-Karonji/biashara-hub) |
 
 ## 🧰 Stack
 
-- **Languages:** TypeScript · JavaScript · Go · PHP · Kotlin · Python · SQL
-- **Backend:** Node.js · NestJS · Express · Laravel · Socket.IO · Prisma · REST & WebSockets
-- **Frontend:** React 19 · Next.js · React Native (Expo) · Electron · Tailwind CSS
-- **Payments & Kenya rails:** M-Pesa Daraja (STK Push, C2B callbacks) · Paystack · KRA eTIMS (OSCU/VSCU) · Africa's Talking
-- **AI & infra:** MCP server development · multi-model LLM orchestration (Anthropic/OpenAI/Groq/Mistral) · Docker · GitHub Actions CI/CD · Redis · PostgreSQL/SQLite/TiDB
+- Languages: TypeScript · JavaScript · Go · PHP · Kotlin · Python · SQL
+- Backend: Node.js · NestJS · Express · Laravel · Socket.IO · Prisma · REST & WebSockets
+- Frontend: React 19 · Next.js · React Native (Expo) · Electron · Tailwind CSS
+- Payments & Kenya rails: M-Pesa Daraja (STK Push, C2B callbacks) · Paystack · KRA eTIMS (OSCU/VSCU) · Africa's Talking
+- AI & infra: MCP server development · multi-model LLM orchestration (Anthropic/OpenAI/Groq/Mistral) · Docker · GitHub Actions CI/CD · Redis · PostgreSQL/SQLite/TiDB
 
 ## 📫 Open to
 
-**Senior / Lead remote roles** and select client builds. Email **karonjipaul.w@gmail.com** — I reply fast.
+Senior / Lead remote roles and select client builds. Email karonjipaul.w@gmail.com — I reply fast.
