@@ -1,8 +1,8 @@
 # Paul Karonji Waithaka
 
-**Full-Stack Developer at [Cres Dynamics](https://cresdynamics.com)** — Nairobi, Kenya (UTC+3)
+**Full-Stack Software Engineer** — Nairobi, Kenya (UTC+3)
 
-I build business systems at Cres Dynamics. Before that I was Lead Engineer at WIK Technologies and shipped production systems with live users: a hospital management platform deployed in 3 hospitals, SaaS products processing real Visa card payments, and an offline-first POS suite with KRA eTIMS fiscalization. Final-year BSc Software Development student (KCA University), working across Kenya's payment rails, offline-first architecture, real-time systems, and AI agent tooling.
+Previously Lead Engineer at WIK Technologies, where I shipped production systems with live users: a hospital management platform deployed in 3 hospitals, SaaS products processing real Visa card payments, and an offline-first POS suite with KRA eTIMS fiscalization. Final-year BSc Software Development student (KCA University), working across Kenya's payment rails, offline-first architecture, real-time systems, and AI agent tooling.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-paulkaronji.netlify.app-7430F7?style=flat-square)](https://paulkaronji.netlify.app)
 [![Resume](https://img.shields.io/badge/Resume-PDF-111111?style=flat-square)](https://paulkaronji.netlify.app/resume.pdf)
